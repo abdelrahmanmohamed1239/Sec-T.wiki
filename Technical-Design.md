@@ -6,7 +6,7 @@
 
 
 
-## Analysis Use case Design: ##
+## Analysis Use Case Design: ##
 
 
 ![USECASE](https://github.com/user-attachments/assets/4f7df78e-d6b9-4f37-a0c8-f68b5e3ac6ba)
