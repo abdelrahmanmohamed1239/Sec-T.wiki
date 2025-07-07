@@ -31,8 +31,8 @@ ________________________________________________________________________________
 
 ## 📋 Requirements  
 
-### **A. Functional Requirements**  
-### **B. Non-Functional Requirements**  
+### **A. Software Requirements**  
+### **B. Hardware Requirements**  
 
 
 ## ⚙️ Installation & Setup  
